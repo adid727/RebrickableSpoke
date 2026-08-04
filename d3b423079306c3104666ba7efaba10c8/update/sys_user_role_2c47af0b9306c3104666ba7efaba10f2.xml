@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description/>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>R08CSLJHj8PB1qoBVDgLpIZBCjDZgj1n7M2VKE6bEOs=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_rebrickable.user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix/>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-17 23:50:02</sys_created_on>
+        <sys_id>2c47af0b9306c3104666ba7efaba10f2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_rebrickable.user</sys_name>
+        <sys_package display_value="Rebrickable Spoke" source="x_597249_rebrickab">d3b423079306c3104666ba7efaba10c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Rebrickable Spoke">d3b423079306c3104666ba7efaba10c8</sys_scope>
+        <sys_update_name>sys_user_role_2c47af0b9306c3104666ba7efaba10f2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-17 23:50:02</sys_updated_on>
+    </sys_user_role>
+</record_update>

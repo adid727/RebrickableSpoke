@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application">
+    <sys_app_application action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category>
+        <description/>
+        <device_type>browser</device_type>
+        <hint/>
+        <name>u_rebrickable</name>
+        <order>100</order>
+        <roles>x_rebrickable.user</roles>
+        <sys_class_name>sys_app_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-17 23:50:02</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ec47e3c39306c3104666ba7efaba1030</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Rebrickable</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Rebrickable Spoke" source="x_597249_rebrickab">d3b423079306c3104666ba7efaba10c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Rebrickable Spoke">d3b423079306c3104666ba7efaba10c8</sys_scope>
+        <sys_update_name>sys_app_application_ec47e3c39306c3104666ba7efaba1030</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-18 18:55:56</sys_updated_on>
+        <title>Rebrickable</title>
+        <view_name/>
+    </sys_app_application>
+</record_update>
